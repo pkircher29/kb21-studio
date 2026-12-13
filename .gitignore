@@ -1,0 +1,5 @@
+__pycache__/
+err.txt
+profile.json
+backup-2*.bin
+!backup-original-*.bin
